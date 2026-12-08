@@ -36,7 +36,7 @@
 
 ### 2. 저장소 내려받기 및 패키지 설치
 ```bash
-git clone https://github.com/<your-username>/harmony-practice-skill.git
+git clone https://github.com/cherry905-boop/harmony-practice-skill.git
 cd harmony-practice-skill
 
 # 가상환경 생성 및 활성화 (Windows PowerShell)
