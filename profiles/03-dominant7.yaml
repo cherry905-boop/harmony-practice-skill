@@ -1,0 +1,18 @@
+name: "3단계: 3화음 전위 + 속7화음 (백병동 중반 / 샬랑 1권 후반)"
+id: "03-dominant7"
+default_style: "classical"
+allowed_chords:
+  major: ["I", "ii", "iii", "IV", "V", "vi", "viio", "V7", "viio7", "viiø7"]
+  minor: ["i", "iio", "III", "iv", "V", "VI", "viio", "V7", "viio7"]
+allowed_inversions:
+  triads: [0, 1, 2]
+  sevenths: [0, 1, 2, 3]   # 7, 65, 43, 42
+allow_64_types: ["cadential", "passing", "pedal"]
+non_chord_tones: false
+allow_secondary_dominants: false
+rules:
+  hidden_5_8_outer: "soprano-step-only"
+  hidden_5_8_inner: "allow"
+  allow_inner_lt_frustrated: true         # V→I에서 내성 이끔음 7→5 하행 조건부 허용(경고)
+  check_harmonic_syncopation: true
+  check_functional_retrogression: true

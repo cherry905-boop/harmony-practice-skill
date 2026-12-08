@@ -1,0 +1,69 @@
+name: "6단계: 고급 변화화음 (백병동 2편: 부속·변성·나폴리6·증6·증3화음)"
+id: "06-chromatic-advanced"
+default_style: "classical"
+allowed_chords:
+  major:
+    - "I"
+    - "ii"
+    - "iio"
+    - "iii"
+    - "IV"
+    - "iv"
+    - "V"
+    - "V+"
+    - "vi"
+    - "bVI"
+    - "bVII"
+    - "viio"
+    - "bII"
+    - "V7"
+    - "V9"
+    - "ii7"
+    - "iiø7"
+    - "IV7"
+    - "vi7"
+    - "viio7"
+    - "viiø7"
+    - "It6"
+    - "It+"
+    - "Fr43"
+    - "Fr+"
+    - "Ger65"
+    - "Ger+"
+  minor:
+    - "i"
+    - "iio"
+    - "III"
+    - "iv"
+    - "IV"
+    - "V"
+    - "V+"
+    - "VI"
+    - "bVII"
+    - "viio"
+    - "bII"
+    - "V7"
+    - "V9"
+    - "iiø7"
+    - "iv7"
+    - "viio7"
+    - "It6"
+    - "It+"
+    - "Fr43"
+    - "Fr+"
+    - "Ger65"
+    - "Ger+"
+allowed_inversions:
+  triads: [0, 1, 2]
+  sevenths: [0, 1, 2, 3]
+allow_64_types: ["cadential", "passing", "pedal", "arpeggiated"]
+non_chord_tones: true
+allow_secondary_dominants: true
+allow_modulation: true
+rules:
+  hidden_5_8_outer: "soprano-step-only"
+  hidden_5_8_inner: "allow"
+  voice_crossing_inner: "warn"
+  allow_inner_lt_frustrated: true
+  check_harmonic_syncopation: true
+  check_functional_retrogression: true

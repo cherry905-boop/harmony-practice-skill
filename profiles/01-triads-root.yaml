@@ -1,0 +1,18 @@
+name: "1단계: 3화음 기본위치 (백병동 초기 / 샬랑 1권 초반)"
+id: "01-triads-root"
+default_style: "textbook-strict"
+allowed_chords:
+  major: ["I", "ii", "iii", "IV", "V", "vi"]
+  minor: ["i", "iv", "V", "VI"]
+allowed_inversions:
+  triads: [0]          # 0=기본위치만 허용
+  sevenths: []         # 7화음 미허용
+allow_64_types: []
+non_chord_tones: false
+allow_secondary_dominants: false
+rules:
+  hidden_5_8_outer: "soprano-step-only"   # 외성 은복 5·8도: 소프라노 순차진행만 허용
+  hidden_5_8_inner: "warn"                # 내성 은복 5·8도: 경고
+  allow_inner_lt_frustrated: false        # 내성 이끔음 하행(frustrated leading tone) 교과서 엄격 금지
+  check_harmonic_syncopation: true        # 약박→강박 동일 화성 정체 체크
+  check_functional_retrogression: true    # D → PD 역행 경고

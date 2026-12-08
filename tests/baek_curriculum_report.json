@@ -1,0 +1,249 @@
+[
+  {
+    "chapter": "1편 2장-1: 주3화음 기본위치 (I-IV-V-I)",
+    "profile": "01-triads-root.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "IV",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 2장-2: 3화음 1·2전위 및 종지적 6/4 (I-IV6-I64-V-I)",
+    "profile": "02-triads-inversions.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "IV6",
+      "I64",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 2장-3: 부3화음 및 단조 위종지 (i-iv-V-VI)",
+    "profile": "01-triads-root.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "i",
+      "iv",
+      "V",
+      "bVI"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 3장: 속7화음 및 전위 (I-V43-I6-V65-I)",
+    "profile": "03-dominant7.yaml",
+    "status": "PARTIAL (0 err, 1 warn)",
+    "rns": [
+      "I",
+      "V43",
+      "I6",
+      "V65",
+      "I"
+    ],
+    "errors": [],
+    "warnings": [
+      "UNEQUAL_5TH(감5도 → 완전5도 진행 (S-A))"
+    ]
+  },
+  {
+    "chapter": "1편 4장: 감7화음과 반감7화음 (i-viio65-i6 in a minor)",
+    "profile": "03-dominant7.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "i",
+      "viio#653",
+      "i6"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 5장: 부7화음 (I-ii65-V7-I)",
+    "profile": "04-secondary-mod.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "ii65",
+      "V7",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 6장: 속9화음 (I-V9(no5)-I)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "V9",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 7장: 비화성음 (경과음 PT + 4-3 계류음 SUS)",
+    "profile": "04-secondary-mod.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "i52",
+      "I",
+      "i54",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "1편 8장: 근친조 전조 (C major -> G major via pivot vi=ii)",
+    "profile": "04-secondary-mod.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "vi",
+      "V(G major)",
+      "I(G major)"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 1장: 부속화음 (I6-V65/V-V-I)",
+    "profile": "04-secondary-mod.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I6",
+      "V65/V",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 2장: 부감7화음 (I6-viio7/V-V-I)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I6",
+      "viio7/V",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 3장: 변성화음/차용화음 (I-iv-V-I in C major)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "iv",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 4장: 나폴리 6화음 (i-N6-V-i in a minor)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "i",
+      "bII6",
+      "V",
+      "i"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 5장: 증6화음 (Ger65 -> i64 -> V -> i in a minor)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "i",
+      "Ger65",
+      "i64",
+      "V",
+      "i"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 6장: 중속화음 (I-V7/V(no5)-V7-I)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "V7/V",
+      "V7",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 7장: 변화화음 (I-V+-I 증3화음)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "V+",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "chapter": "2편 8장: 고급전조 (변성화음 경유 C major -> Ab major)",
+    "profile": "06-chromatic-advanced.yaml",
+    "status": "PARTIAL (0 err, 4 warn)",
+    "rns": [
+      "I",
+      "iv",
+      "V7(A- major)",
+      "I(A- major)"
+    ],
+    "errors": [],
+    "warnings": [
+      "VOICE_CROSSING(성부 교차: A(D-4) < T(E-4))",
+      "VOICE_CROSSING(성부 교차: A(C4) < T(E-4))",
+      "VOICE_OVERLAP(성부 침범: T(E-4)가 이전 A(D-4)를 초과)",
+      "VOICE_OVERLAP(성부 침범: A(C4)가 이전 T(E-4) 아래로 하강)"
+    ]
+  },
+  {
+    "chapter": "2편 9장: 동형진행 (5도권 I-IV6-viio6-iii6-vi-ii6-V-I)",
+    "profile": "04-secondary-mod.yaml",
+    "status": "PASS (0 err, 0 warn)",
+    "rns": [
+      "I",
+      "IV6",
+      "viio6",
+      "iii6",
+      "vi",
+      "ii6",
+      "V",
+      "I"
+    ],
+    "errors": [],
+    "warnings": []
+  }
+]

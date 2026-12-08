@@ -1,0 +1,20 @@
+name: "5단계: 바흐 코랄 실습 (비화성음·부속화음·아르페지오 6/4·내성 교차 완화)"
+id: "05-bach-chorale"
+default_style: "bach-chorale"
+allowed_chords:
+  major: ["I", "ii", "iii", "IV", "V", "vi", "viio", "V7", "ii7", "IV7", "vi7", "viio7", "viiø7"]
+  minor: ["i", "iio", "III", "iv", "V", "VI", "bVII", "viio", "V7", "iiø7", "iv7", "viio7"]
+allowed_inversions:
+  triads: [0, 1, 2]
+  sevenths: [0, 1, 2, 3]
+allow_64_types: ["cadential", "passing", "pedal", "arpeggiated"]
+non_chord_tones: true
+allow_secondary_dominants: true
+allow_modulation: true
+rules:
+  hidden_5_8_outer: "soprano-step-only"
+  hidden_5_8_inner: "allow"
+  voice_crossing_inner: "warn"            # 바흐 코랄 내성(A-T/T-B) 일시적 교차는 Warning으로 완화
+  allow_inner_lt_frustrated: true
+  check_harmonic_syncopation: true
+  check_functional_retrogression: true

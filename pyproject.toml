@@ -1,0 +1,13 @@
+[project]
+name = "harmony-practice-skill"
+version = "0.1.0"
+description = "Four-part harmony practice verifier and musical coach (Bach chorale & Classical styles)"
+requires-python = ">=3.10"
+dependencies = [
+    "music21>=9.1.0",
+    "pyyaml>=6.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

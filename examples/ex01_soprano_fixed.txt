@@ -1,0 +1,9 @@
+# 고전파 스타일 모범 수정안 (소프라노 선율 고정)
+# 진행: I - IV6 - V - vi | ii6 - I64(종지적) - V7 - I (PAC)
+TITLE: Ex 01 - Soprano Harmonization (Classical Fixed)
+KEY: C
+TIME: 4/4
+S: E5:1 F5:1 G5:1 E5:1 | D5:1 C5:1 B4:1 C5:1
+A: C5:1 C5:1 B4:1 C5:1 | A4:1 G4:1 F4:1 E4:1
+T: G4:1 F4:1 D4:1 C4:1 | D4:1 E4:1 D4:1 C4:1
+B: C3:1 A3:1 G3:1 A3:1 | F3:1 G3:1 G3:1 C3:1

@@ -1,0 +1,19 @@
+name: "4단계: 부속화음 및 근친조 전조 (백병동 후반 / 샬랑 2권)"
+id: "04-secondary-mod"
+default_style: "bach-chorale"
+allowed_chords:
+  major: ["I", "ii", "iii", "IV", "V", "vi", "viio", "V7", "ii7", "IV7", "vi7", "viio7", "viiø7"]
+  minor: ["i", "iio", "III", "iv", "V", "VI", "viio", "V7", "iiø7", "iv7", "viio7"]
+allowed_inversions:
+  triads: [0, 1, 2]
+  sevenths: [0, 1, 2, 3]
+allow_64_types: ["cadential", "passing", "pedal", "arpeggiated"]
+non_chord_tones: true
+allow_secondary_dominants: true
+allow_modulation: true
+rules:
+  hidden_5_8_outer: "soprano-step-only"
+  hidden_5_8_inner: "allow"
+  allow_inner_lt_frustrated: true
+  check_harmonic_syncopation: true
+  check_functional_retrogression: true

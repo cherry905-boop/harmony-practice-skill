@@ -1,0 +1,23 @@
+# 내 과제에 맞게 복사해서 사용하는 커스텀 프로파일 템플릿
+name: "커스텀 과제 범위 (예: 백병동 제5장 소프라노 과제)"
+id: "custom"
+default_style: "textbook-strict"   # textbook-strict | bach-chorale | classical
+
+allowed_chords:
+  major: ["I", "ii", "IV", "V", "vi", "V7"]
+  minor: ["i", "iio", "iv", "V", "VI", "V7"]
+
+allowed_inversions:
+  triads: [0, 1, 2]                # 0=기본, 1=6화음, 2=64화음
+  sevenths: [0, 1, 2, 3]           # 0=7, 1=65, 2=43, 3=42
+
+allow_64_types: ["cadential", "passing", "pedal"]
+non_chord_tones: false
+allow_secondary_dominants: false
+
+rules:
+  hidden_5_8_outer: "soprano-step-only"   # strict | soprano-step-only | allow
+  hidden_5_8_inner: "warn"                # strict | warn | allow
+  allow_inner_lt_frustrated: false
+  check_harmonic_syncopation: true
+  check_functional_retrogression: true

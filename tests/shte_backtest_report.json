@@ -1,0 +1,383 @@
+{
+  "dataset": "Sposobin Harmony Textbook Exercises (SHTE V1.0)",
+  "total_files": 193,
+  "parse_errors": 0,
+  "total_slices": 4523,
+  "zero_error_files": 158,
+  "zero_error_rate_pct": 81.9,
+  "auto_key_accuracy": "191/193 (99.0%)",
+  "error_counts_by_code": {
+    "SPACING": 86,
+    "UNRESOLVED_LEADING_TONE": 22,
+    "UNRESOLVED_7TH": 16,
+    "INVALID_64_CHORD": 13,
+    "AUGMENTED_MELODY": 5,
+    "DOUBLED_LEADING_TONE": 4,
+    "PARALLEL_8VE": 3,
+    "HIDDEN_5_8_OUTER": 3,
+    "VOICE_CROSSING": 3,
+    "PARALLEL_5TH": 2
+  },
+  "warning_counts_by_code": {
+    "VOCAL_RANGE": 147,
+    "OUT_OF_SCOPE": 138,
+    "HIDDEN_5_8_INNER": 125,
+    "FRUSTRATED_LEADING_TONE": 88,
+    "VOICE_OVERLAP": 47,
+    "HARMONIC_SYNCOPATION": 22,
+    "FUNCTIONAL_RETROGRESSION": 14,
+    "UNEQUAL_5TH": 13,
+    "CONTRARY_8VE": 5
+  },
+  "by_chapter": {
+    "ch4": {
+      "profile": "01-triads-root.yaml",
+      "files": 12,
+      "zero_error_files": 12,
+      "pass_rate_pct": 100.0,
+      "slices": 130,
+      "top_errors": {}
+    },
+    "ch5": {
+      "profile": "01-triads-root.yaml",
+      "files": 8,
+      "zero_error_files": 7,
+      "pass_rate_pct": 87.5,
+      "slices": 156,
+      "top_errors": {
+        "UNRESOLVED_7TH": 1
+      }
+    },
+    "ch6": {
+      "profile": "01-triads-root.yaml",
+      "files": 18,
+      "zero_error_files": 16,
+      "pass_rate_pct": 88.9,
+      "slices": 396,
+      "top_errors": {
+        "UNRESOLVED_7TH": 2
+      }
+    },
+    "ch7": {
+      "profile": "02-triads-inversions.yaml",
+      "files": 6,
+      "zero_error_files": 5,
+      "pass_rate_pct": 83.3,
+      "slices": 116,
+      "top_errors": {
+        "UNRESOLVED_LEADING_TONE": 1
+      }
+    },
+    "ch8": {
+      "profile": "02-triads-inversions.yaml",
+      "files": 9,
+      "zero_error_files": 8,
+      "pass_rate_pct": 88.9,
+      "slices": 192,
+      "top_errors": {
+        "AUGMENTED_MELODY": 1,
+        "UNRESOLVED_7TH": 1,
+        "UNRESOLVED_LEADING_TONE": 1
+      }
+    },
+    "ch9": {
+      "profile": "02-triads-inversions.yaml",
+      "files": 9,
+      "zero_error_files": 7,
+      "pass_rate_pct": 77.8,
+      "slices": 165,
+      "top_errors": {
+        "UNRESOLVED_LEADING_TONE": 2
+      }
+    },
+    "ch10": {
+      "profile": "02-triads-inversions.yaml",
+      "files": 10,
+      "zero_error_files": 9,
+      "pass_rate_pct": 90.0,
+      "slices": 243,
+      "top_errors": {
+        "INVALID_64_CHORD": 1
+      }
+    },
+    "ch11": {
+      "profile": "02-triads-inversions.yaml",
+      "files": 15,
+      "zero_error_files": 11,
+      "pass_rate_pct": 73.3,
+      "slices": 265,
+      "top_errors": {
+        "UNRESOLVED_LEADING_TONE": 4,
+        "AUGMENTED_MELODY": 3,
+        "PARALLEL_8VE": 1,
+        "PARALLEL_5TH": 1
+      }
+    },
+    "ch12": {
+      "profile": "02-triads-inversions.yaml",
+      "files": 10,
+      "zero_error_files": 5,
+      "pass_rate_pct": 50.0,
+      "slices": 234,
+      "top_errors": {
+        "SPACING": 13,
+        "UNRESOLVED_LEADING_TONE": 6,
+        "INVALID_64_CHORD": 2,
+        "PARALLEL_8VE": 2
+      }
+    },
+    "ch13": {
+      "profile": "03-dominant7.yaml",
+      "files": 9,
+      "zero_error_files": 5,
+      "pass_rate_pct": 55.6,
+      "slices": 216,
+      "top_errors": {
+        "UNRESOLVED_7TH": 3,
+        "UNRESOLVED_LEADING_TONE": 1,
+        "PARALLEL_5TH": 1,
+        "HIDDEN_5_8_OUTER": 1
+      }
+    },
+    "ch14": {
+      "profile": "03-dominant7.yaml",
+      "files": 11,
+      "zero_error_files": 11,
+      "pass_rate_pct": 100.0,
+      "slices": 234,
+      "top_errors": {}
+    },
+    "ch15": {
+      "profile": "03-dominant7.yaml",
+      "files": 10,
+      "zero_error_files": 9,
+      "pass_rate_pct": 90.0,
+      "slices": 268,
+      "top_errors": {
+        "HIDDEN_5_8_OUTER": 1
+      }
+    },
+    "ch16": {
+      "profile": "03-dominant7.yaml",
+      "files": 10,
+      "zero_error_files": 9,
+      "pass_rate_pct": 90.0,
+      "slices": 259,
+      "top_errors": {
+        "UNRESOLVED_LEADING_TONE": 1
+      }
+    },
+    "ch18": {
+      "profile": "04-secondary-mod.yaml",
+      "files": 9,
+      "zero_error_files": 8,
+      "pass_rate_pct": 88.9,
+      "slices": 292,
+      "top_errors": {
+        "SPACING": 19,
+        "INVALID_64_CHORD": 4
+      }
+    },
+    "ch19": {
+      "profile": "04-secondary-mod.yaml",
+      "files": 7,
+      "zero_error_files": 4,
+      "pass_rate_pct": 57.1,
+      "slices": 174,
+      "top_errors": {
+        "UNRESOLVED_7TH": 1,
+        "UNRESOLVED_LEADING_TONE": 1,
+        "INVALID_64_CHORD": 1
+      }
+    },
+    "ch20": {
+      "profile": "04-secondary-mod.yaml",
+      "files": 7,
+      "zero_error_files": 6,
+      "pass_rate_pct": 85.7,
+      "slices": 203,
+      "top_errors": {
+        "UNRESOLVED_LEADING_TONE": 2
+      }
+    },
+    "ch21": {
+      "profile": "04-secondary-mod.yaml",
+      "files": 17,
+      "zero_error_files": 14,
+      "pass_rate_pct": 82.4,
+      "slices": 485,
+      "top_errors": {
+        "VOICE_CROSSING": 3,
+        "UNRESOLVED_7TH": 2,
+        "UNRESOLVED_LEADING_TONE": 2
+      }
+    },
+    "ch22": {
+      "profile": "04-secondary-mod.yaml",
+      "files": 10,
+      "zero_error_files": 7,
+      "pass_rate_pct": 70.0,
+      "slices": 333,
+      "top_errors": {
+        "SPACING": 54,
+        "INVALID_64_CHORD": 5,
+        "UNRESOLVED_7TH": 5,
+        "DOUBLED_LEADING_TONE": 4
+      }
+    },
+    "ch23": {
+      "profile": "04-secondary-mod.yaml",
+      "files": 6,
+      "zero_error_files": 5,
+      "pass_rate_pct": 83.3,
+      "slices": 162,
+      "top_errors": {
+        "UNRESOLVED_LEADING_TONE": 1
+      }
+    }
+  },
+  "piano_2staff_comparison": {
+    "tested": 0,
+    "parse_errors": 0,
+    "slice_count_match": 0,
+    "files_with_parse_warnings": 0
+  },
+  "sample_failures": [
+    {
+      "file": "ch5/ch5-03_E- major.xml",
+      "profile": "01-triads-root.yaml",
+      "key": "E- major",
+      "errors": [
+        "m2b1.0:UNRESOLVED_7TH(7화음 제7음 미해결 (S: B-4 → C5, 하행 순차 필요))"
+      ]
+    },
+    {
+      "file": "ch6/ch6-04(2)_g minor.xml",
+      "profile": "01-triads-root.yaml",
+      "key": "g minor",
+      "errors": [
+        "m2b4.0:UNRESOLVED_7TH(7화음 제7음 미해결 (S: F#4 → B-4, 하행 순차 필요))"
+      ]
+    },
+    {
+      "file": "ch6/ch6-07(1)_f# minor.xml",
+      "profile": "01-triads-root.yaml",
+      "key": "f# minor",
+      "errors": [
+        "m8b1.0:UNRESOLVED_7TH(7화음 제7음 미해결 (B: B2 → F#3, 하행 순차 필요))"
+      ]
+    },
+    {
+      "file": "ch7/ch7-04_B- major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "B- major",
+      "errors": [
+        "m5b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (S: A4 → D5))"
+      ]
+    },
+    {
+      "file": "ch8/ch8-08_B- major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "B- major",
+      "errors": [
+        "m6b4.0:AUGMENTED_MELODY(B 성부 선율 증음정 진행 (A3 → E-3, A4))",
+        "m6b4.0:UNRESOLVED_7TH(7화음 제7음 미해결 (B: A3 → E-3, 하행 순차 필요))",
+        "m8b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (T: A3 → D4))"
+      ]
+    },
+    {
+      "file": "ch9/ch9-01_F major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "F major",
+      "errors": [
+        "m8b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (T: E3 → A3))"
+      ]
+    },
+    {
+      "file": "ch9/ch9-09_A- major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "A- major",
+      "errors": [
+        "m7b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (T: G3 → C4))"
+      ]
+    },
+    {
+      "file": "ch10/ch10-04_G major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "G major",
+      "errors": [
+        "m4b1.0:INVALID_64_CHORD(부적절한 6/4 화음 사용 (I64): 종지적·경과적·보조적 용법에 맞지 않음)"
+      ]
+    },
+    {
+      "file": "ch11/ch11-07_A- major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "A- major",
+      "errors": [
+        "m8b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (T: G3 → C4))"
+      ]
+    },
+    {
+      "file": "ch11/ch11-10(1)_f# minor.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "f# minor",
+      "errors": [
+        "m6b1.0:AUGMENTED_MELODY(T 성부 선율 증음정 진행 (E#4 → D4, A2))",
+        "m6b1.0:PARALLEL_8VE(병행 8도/동음 (S-B))",
+        "m6b1.0:PARALLEL_5TH(병행 5도 (A-B))",
+        "m8b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (S: E#4 → A4))"
+      ]
+    },
+    {
+      "file": "ch11/ch11-10(2)_f# minor.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "f# minor",
+      "errors": [
+        "m6b1.0:AUGMENTED_MELODY(T 성부 선율 증음정 진행 (E#4 → B3, A4))",
+        "m8b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (S: E#4 → A4))"
+      ]
+    },
+    {
+      "file": "ch11/ch11-10(3)_f# minor.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "f# minor",
+      "errors": [
+        "m6b1.0:AUGMENTED_MELODY(T 성부 선율 증음정 진행 (E#4 → B3, A4))",
+        "m8b1.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (S: E#4 → A4))"
+      ]
+    },
+    {
+      "file": "ch12/ch12-02(1)_D major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "D major",
+      "errors": [
+        "m5b1.0:SPACING(성부 간격 초과 (A-T: 15반음 > 1옥타브))",
+        "m5b1.5:SPACING(성부 간격 초과 (A-T: 13반음 > 1옥타브))",
+        "m5b2.0:SPACING(성부 간격 초과 (A-T: 17반음 > 1옥타브))",
+        "m5b3.0:SPACING(성부 간격 초과 (A-T: 15반음 > 1옥타브))",
+        "m6b1.0:SPACING(성부 간격 초과 (A-T: 15반음 > 1옥타브))"
+      ]
+    },
+    {
+      "file": "ch12/ch12-02(2)_D major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "D major",
+      "errors": [
+        "m7b1.0:SPACING(성부 간격 초과 (A-T: 17반음 > 1옥타브))",
+        "m7b2.0:SPACING(성부 간격 초과 (A-T: 17반음 > 1옥타브))",
+        "m7b3.0:SPACING(성부 간격 초과 (A-T: 14반음 > 1옥타브))",
+        "m8b1.0:INVALID_64_CHORD(부적절한 6/4 화음 사용 (I64): 종지적·경과적·보조적 용법에 맞지 않음)",
+        "m7b2.0:PARALLEL_8VE(병행 8도/동음 (S-B))"
+      ]
+    },
+    {
+      "file": "ch12/ch12-03(1)_B- major.xml",
+      "profile": "02-triads-inversions.yaml",
+      "key": "B- major",
+      "errors": [
+        "m1b4.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (B: A3 → D3))",
+        "m3b3.0:UNRESOLVED_LEADING_TONE(이끔음 미해결 (B: A2 → D3))"
+      ]
+    }
+  ]
+}

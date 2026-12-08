@@ -1,0 +1,418 @@
+{
+  "suite_a": [
+    {
+      "name": "01_parallel_5th",
+      "passed": true,
+      "detail": "Expect PARALLEL_5TH",
+      "codes": [
+        "OUT_OF_SCOPE",
+        "PARALLEL_5TH"
+      ]
+    },
+    {
+      "name": "02_parallel_8ve",
+      "passed": true,
+      "detail": "Expect PARALLEL_8VE",
+      "codes": [
+        "PARALLEL_8VE",
+        "PARALLEL_5TH"
+      ]
+    },
+    {
+      "name": "03_contrary_5th",
+      "passed": true,
+      "detail": "Expect CONTRARY_5TH",
+      "codes": [
+        "SPACING",
+        "CONTRARY_5TH"
+      ]
+    },
+    {
+      "name": "04a_hidden_8ve_outer_leap",
+      "passed": true,
+      "detail": "Expect HIDDEN_5_8_OUTER",
+      "codes": [
+        "VOCAL_RANGE",
+        "HIDDEN_5_8_OUTER"
+      ]
+    },
+    {
+      "name": "04b_hidden_8ve_outer_step_allowed",
+      "passed": true,
+      "detail": "Expect NO HIDDEN_5_8_OUTER",
+      "codes": []
+    },
+    {
+      "name": "05_crossing_and_spacing",
+      "passed": true,
+      "detail": "Expect VOICE_CROSSING & SPACING",
+      "codes": [
+        "VOICE_CROSSING",
+        "SPACING"
+      ]
+    },
+    {
+      "name": "06_augmented_2nd_minor",
+      "passed": true,
+      "detail": "Expect AUGMENTED_MELODY",
+      "codes": [
+        "OUT_OF_SCOPE",
+        "AUGMENTED_MELODY",
+        "PARALLEL_5TH"
+      ]
+    },
+    {
+      "name": "07_leading_tone_double_and_unresolved",
+      "passed": true,
+      "detail": "Expect DOUBLED_LEADING_TONE & UNRESOLVED_LEADING_TONE",
+      "codes": [
+        "DOUBLED_LEADING_TONE",
+        "HIDDEN_5_8_OUTER",
+        "UNRESOLVED_LEADING_TONE"
+      ]
+    },
+    {
+      "name": "08_unresolved_7th",
+      "passed": true,
+      "detail": "Expect UNRESOLVED_7TH",
+      "codes": [
+        "UNRESOLVED_7TH"
+      ]
+    },
+    {
+      "name": "09a_invalid_64",
+      "passed": true,
+      "detail": "Expect INVALID_64_CHORD",
+      "codes": [
+        "INVALID_64_CHORD",
+        "HIDDEN_5_8_OUTER"
+      ]
+    },
+    {
+      "name": "09b_valid_pedal_64",
+      "passed": true,
+      "detail": "Expect NO INVALID_64_CHORD",
+      "codes": []
+    },
+    {
+      "name": "10_functional_retrogression",
+      "passed": true,
+      "detail": "Expect FUNCTIONAL_RETROGRESSION",
+      "codes": [
+        "PARALLEL_5TH",
+        "PARALLEL_5TH",
+        "PARALLEL_8VE",
+        "FUNCTIONAL_RETROGRESSION"
+      ]
+    },
+    {
+      "name": "11_scope_blocks_V7",
+      "passed": true,
+      "detail": "Expect OUT_OF_SCOPE",
+      "codes": [
+        "OUT_OF_SCOPE"
+      ]
+    },
+    {
+      "name": "12_piano_2staff_parsing",
+      "passed": true,
+      "detail": "slices=3, errors=0",
+      "codes": []
+    },
+    {
+      "name": "13_minor_clean_V_to_VI",
+      "passed": true,
+      "detail": "Expect 0 errors & 0 warnings (minor VI), got err=0 warn=0",
+      "codes": []
+    },
+    {
+      "name": "14_minor_V_to_VI_unresolved_LT",
+      "passed": true,
+      "detail": "Expect UNRESOLVED_LEADING_TONE on minor V->VI",
+      "codes": [
+        "AUGMENTED_MELODY",
+        "UNRESOLVED_LEADING_TONE"
+      ]
+    },
+    {
+      "name": "15_secondary_dominant_V_of_V",
+      "passed": true,
+      "detail": "Expect V/V recognized & in scope, rns=['I', 'V7/V', 'V', 'I']",
+      "codes": [
+        "PARALLEL_5TH"
+      ]
+    },
+    {
+      "name": "16_v7_to_v42_to_i6_clean",
+      "passed": true,
+      "detail": "Expect NO UNRESOLVED_7TH on V7->V42->I6",
+      "codes": [
+        "PARALLEL_8VE"
+      ]
+    },
+    {
+      "name": "17_v43_to_i6_7th_up_exception",
+      "passed": true,
+      "detail": "Expect NO UNRESOLVED_7TH on V43->I6",
+      "codes": [
+        "UNEQUAL_5TH"
+      ]
+    },
+    {
+      "name": "18_sustained_soprano_beat_calc",
+      "passed": true,
+      "detail": "Expect beats=[1.0, 2.0], got=[1.0, 2.0]",
+      "codes": []
+    },
+    {
+      "name": "19_nct_passing_tone_clean",
+      "passed": true,
+      "detail": "Expect PT on slice 1 & no false error, ncts=[{}, {'S': 'PT'}, {}]",
+      "codes": []
+    },
+    {
+      "name": "20_nct_neighbor_tone_clean",
+      "passed": true,
+      "detail": "Expect NT on slice 1 & 0 errors, ncts=[{}, {'S': 'NT'}, {}]",
+      "codes": []
+    },
+    {
+      "name": "21_nct_suspension_4_3_clean",
+      "passed": true,
+      "detail": "Expect SUS on slice 1 & no INVALID_64_CHORD, ncts=[{}, {'S': 'SUS'}, {'S': 'NT'}, {}]",
+      "codes": [
+        "CONTRARY_5TH"
+      ]
+    },
+    {
+      "name": "22_arpeggiated_64_allowed",
+      "passed": true,
+      "detail": "Expect arpeggiated 6/4 allowed in 04-secondary-mod",
+      "codes": []
+    },
+    {
+      "name": "23_bach_inner_crossing_warn",
+      "passed": true,
+      "detail": "Expect VOICE_CROSSING as warning in 05-bach-chorale, got=[{'severity': 'warning', 'code': 'VOICE_CROSSING', 'measure': 1, 'beat': 1.0, 'offset': 0.0, 'voices': ['A', 'T'], 'message': '성부 교차: A(G4) < T(C5)', 'short_label': '교차(A-T)'}]",
+      "codes": [
+        "VOCAL_RANGE",
+        "VOICE_CROSSING"
+      ]
+    }
+  ],
+  "suite_b": {
+    "chorales_tested": 20,
+    "parse_errors": 0,
+    "total_slices": 1566,
+    "unknown_rn_slices": 0,
+    "error_counts_by_code": {
+      "INVALID_64_CHORD": 32,
+      "VOICE_CROSSING": 21,
+      "SPACING": 18,
+      "UNRESOLVED_7TH": 16,
+      "UNRESOLVED_LEADING_TONE": 16,
+      "HIDDEN_5_8_OUTER": 5,
+      "DOUBLED_LEADING_TONE": 1,
+      "PARALLEL_5TH": 1,
+      "CONTRARY_5TH": 1
+    },
+    "warning_counts_by_code": {
+      "VOICE_OVERLAP": 179,
+      "OUT_OF_SCOPE": 176,
+      "VOICE_CROSSING": 59,
+      "FUNCTIONAL_RETROGRESSION": 52,
+      "FRUSTRATED_LEADING_TONE": 31,
+      "VOCAL_RANGE": 7,
+      "UNEQUAL_5TH": 2,
+      "HARMONIC_SYNCOPATION": 1
+    },
+    "per_chorale_sample": [
+      {
+        "work": "bwv10.7.mxl",
+        "key": "g minor",
+        "slices": 68,
+        "errors": 7,
+        "warnings": 55,
+        "top_errors": [
+          [
+            "UNRESOLVED_7TH",
+            5
+          ],
+          [
+            "SPACING",
+            1
+          ],
+          [
+            "INVALID_64_CHORD",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv101.7.mxl",
+        "key": "d minor",
+        "slices": 62,
+        "errors": 1,
+        "warnings": 17,
+        "top_errors": [
+          [
+            "INVALID_64_CHORD",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv102.7.mxl",
+        "key": "g minor",
+        "slices": 72,
+        "errors": 3,
+        "warnings": 18,
+        "top_errors": [
+          [
+            "INVALID_64_CHORD",
+            2
+          ],
+          [
+            "UNRESOLVED_7TH",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv103.6.mxl",
+        "key": "b minor",
+        "slices": 86,
+        "errors": 11,
+        "warnings": 35,
+        "top_errors": [
+          [
+            "INVALID_64_CHORD",
+            4
+          ],
+          [
+            "UNRESOLVED_LEADING_TONE",
+            3
+          ],
+          [
+            "SPACING",
+            2
+          ]
+        ]
+      },
+      {
+        "work": "bwv104.6.mxl",
+        "key": "A major",
+        "slices": 69,
+        "errors": 4,
+        "warnings": 22,
+        "top_errors": [
+          [
+            "INVALID_64_CHORD",
+            2
+          ],
+          [
+            "UNRESOLVED_7TH",
+            1
+          ],
+          [
+            "UNRESOLVED_LEADING_TONE",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv108.6.mxl",
+        "key": "b minor",
+        "slices": 98,
+        "errors": 4,
+        "warnings": 29,
+        "top_errors": [
+          [
+            "SPACING",
+            2
+          ],
+          [
+            "HIDDEN_5_8_OUTER",
+            1
+          ],
+          [
+            "UNRESOLVED_7TH",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv11.6.mxl",
+        "key": "D major",
+        "slices": 107,
+        "errors": 7,
+        "warnings": 41,
+        "top_errors": [
+          [
+            "INVALID_64_CHORD",
+            5
+          ],
+          [
+            "UNRESOLVED_LEADING_TONE",
+            1
+          ],
+          [
+            "UNRESOLVED_7TH",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv110.7.mxl",
+        "key": "b minor",
+        "slices": 70,
+        "errors": 1,
+        "warnings": 13,
+        "top_errors": [
+          [
+            "UNRESOLVED_LEADING_TONE",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv111.6.mxl",
+        "key": "a minor",
+        "slices": 127,
+        "errors": 7,
+        "warnings": 26,
+        "top_errors": [
+          [
+            "INVALID_64_CHORD",
+            6
+          ],
+          [
+            "UNRESOLVED_LEADING_TONE",
+            1
+          ]
+        ]
+      },
+      {
+        "work": "bwv112.5.mxl",
+        "key": "G major",
+        "slices": 98,
+        "errors": 8,
+        "warnings": 14,
+        "top_errors": [
+          [
+            "SPACING",
+            5
+          ],
+          [
+            "UNRESOLVED_LEADING_TONE",
+            2
+          ],
+          [
+            "DOUBLED_LEADING_TONE",
+            1
+          ]
+        ]
+      }
+    ]
+  }
+}
